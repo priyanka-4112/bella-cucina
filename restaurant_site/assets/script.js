@@ -25,7 +25,7 @@ const menu = [
   { id: 4, name: "Quattro Formaggi", cat: "pizza", price: 540, desc: "Four cheeses on a creamy base", img: "assets/images/quattro-formaggi.jpeg" },
   { id: 5, name: "Tagliatelle Alfredo", cat: "mains", price: 520, desc: "Creamy parmesan sauce, parsley", img: "assets/images/tagliatelle-alfredo.jpeg" },
   { id: 6, name: "Penne Arrabbiata", cat: "mains", price: 480, desc: "Chili, garlic, tomato sauce", img: "assets/images/penne-arrabbiata.jpeg" },
-  { id: 7, name: "Tiramisu", cat: "dessert", price: 260, desc: "Layers of mascarpone, coffee-soaked ladyfingers", img: "assets/images/panna-cotta.jpeg" },
+  { id: 7, name: "Tiramisu", cat: "dessert", price: 260, desc: "Layers of mascarpone, coffee-soaked ladyfingers", img: "assets/images/tiramisu.jpeg" },
   { id: 8, name: "Panna Cotta", cat: "dessert", price: 240, desc: "Silky vanilla cream, berry coulis", img: "assets/images/panna-cotta.jpeg" },
 ];
 
